@@ -27,4 +27,8 @@ This Wiki will help you getting started with NodeMCU
 The [NodeMCU ](http://nodemcu.com/index_en.html) (Node MicroController Unit) is an open source software and hardware development environment that is built around a very inexpensive System-on-a-Chip (SoC) called the ESP8266. The ESP8266, designed and manufactured by Espressif Systems, contains all crucial elements of the modern computer: CPU, RAM, networking (wifi), and even a modern operating system and SDK,but it is quite difficult to work with ESP8266. 
 
 Borrowing a page from playbooks of Arduino and Raspberry Pi, the NodeMCU aims to simplify the development of ESP8266 by making it Plug and Play.
-https://en.wikipedia.org/wiki/File:NodeMCU_DEVKIT_1.0.jpg
+![](https://en.wikipedia.org/wiki/File:NodeMCU_DEVKIT_1.0.jpg)
+
+![](https://4.bp.blogspot.com/-CsD9T4NUeMw/VrjblpNQzZI/AAAAAAAAAQs/yMUWFV1qsk4/s1600/NodeMCU_Pinout.png)
+
+
