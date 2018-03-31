@@ -34,3 +34,9 @@ Borrowing a page from playbooks of Arduino and Raspberry Pi, the NodeMCU aims to
 ![](https://4.bp.blogspot.com/-CsD9T4NUeMw/VrjblpNQzZI/AAAAAAAAAQs/yMUWFV1qsk4/s1600/NodeMCU_Pinout.png)
 
 
+##Installing Arduino IDE and Drivers
+Lets get started with the software.
+
+First Arduino IDE (Integrated Development Environment) is required to download.Arduino IDE is the text editor to program,compile and upload the code to NodeMCU.
+
+Download the software from this link [here](https://www.arduino.cc/en/Main/Software).
