@@ -60,7 +60,20 @@ There are two manufacturers of NodeMCU
 2.Lolin 
 ![NodeMCU lolin](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/lolin.jpg)
 They both have different drivers used.
-The respective drivers are uploaded here
+
+The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/nodemcu/tree/master/Drivers)
+
+**CH340 DRIVER INSTALLATION**
+1.Extract the ZIP file.
+
+2.Run the SETUP file.
+
+**CP2102 DRIVER INSTALLATION**
+1.Extract the ZIP file
+
+2.Run the ``CP210xVCPInstaller_x64.exe`` -for 64 bit System, ``CP210xVCPInstaller_x86.exe`` -32 bit System
+
+ 
 
 
 
