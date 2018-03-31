@@ -42,6 +42,14 @@ First Arduino IDE (Integrated Development Environment) is required to download.A
 1.Download the software from this link [here](https://www.arduino.cc/en/Main/Software) and install the software based on your System requirements.
 
 2.After the Arduino IDE has been installed,its time to install NodeMCU board in Arduino IDE.
-    Go to ``File->Preferences`` and add 
+    Go to ``File->Preferences`` and addd the following code in the ``Additional Board Managers URL's``
   ``http://arduino.esp8266.com/versions/2.3.0/package_esp8266com_index.json``
+
+"Insert_preferences.png file"
+
+3.After completing the above steps,go to ``Tools`` and ``Boards`` and then select the ``Board Manager``
+"Insert the Board managers photo"
+
+4.Navigate to esp8266 (Scroll Down) by esp8266 community and click Install. 
+
 
