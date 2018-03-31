@@ -1,4 +1,4 @@
-### Getting Started with NodeMCU
+### **Getting Started with NodeMCU**
 -Sambhav
 
 Before we start,Lets understand what NodeMCU is and why do we use it for.
@@ -22,3 +22,9 @@ This Wiki will help you getting started with NodeMCU
 4.Test Code
 
 5.Exercise
+
+## NodeMCU 
+The [NodeMCU ](http://nodemcu.com/index_en.html) (Node MicroController Unit) is an open source software and hardware development environment that is built around a very inexpensive System-on-a-Chip (SoC) called the ESP8266. The ESP8266, designed and manufactured by Espressif Systems, contains all crucial elements of the modern computer: CPU, RAM, networking (wifi), and even a modern operating system and SDK,but it is quite difficult to work with ESP8266. 
+
+Borrowing a page from playbooks of Arduino and Raspberry Pi, the NodeMCU aims to simplify the development of ESP8266 by making it Plug and Play.
+https://en.wikipedia.org/wiki/File:NodeMCU_DEVKIT_1.0.jpg
