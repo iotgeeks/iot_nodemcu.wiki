@@ -39,4 +39,9 @@ Lets get started with the software.
 
 First Arduino IDE (Integrated Development Environment) is required to download.Arduino IDE is the text editor to program,compile and upload the code to NodeMCU.
 
-Download the software from this link [here](https://www.arduino.cc/en/Main/Software).
+1.Download the software from this link [here](https://www.arduino.cc/en/Main/Software) and install the software based on your System requirements.
+
+2.After the Arduino IDE has been installed,its time to install NodeMCU board in Arduino IDE.
+    Go to ``File->Preferences`` and add 
+  ``http://arduino.esp8266.com/versions/2.3.0/package_esp8266com_index.json``
+
