@@ -45,11 +45,21 @@ First Arduino IDE (Integrated Development Environment) is required to download.A
     Go to ``File->Preferences`` and addd the following code in the ``Additional Board Managers URL's``
   ``http://arduino.esp8266.com/versions/2.3.0/package_esp8266com_index.json``
 
-"Insert_preferences.png file"
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/preference.PNG)
 
 3.After completing the above steps,go to ``Tools`` and ``Boards`` and then select the ``Board Manager``
-"Insert the Board managers photo"
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/board%20manager.png)
 
 4.Navigate to esp8266 (Scroll Down) by esp8266 community and click Install. 
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/board%20manager%20open.PNG)
+
+### Installing Drivers
+There are two manufacturers of NodeMCU
+1.Amica
+![NodeMCU amica](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/amica.jpg)
+2.Lolin 
+![NodeMCU lolin](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/lolin.jpg)
+They both have different drivers used.
+
 
 
