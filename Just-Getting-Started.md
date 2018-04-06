@@ -86,7 +86,7 @@ Before that connect your NodeMCU to the System.
 
 
 ## Assembling the Hardware 
-**Finally to the fun part** 
+**Finally to the fun part**<br>
 1.Connect the board if not connected to the computer.<br>
 2.Go to ``Tools->Boards->NodeMCU 1.0 (ESP 12E Module)`` <br>
 3.Go to ``Tools->port`` and select the port which corresponds to NodeMCU Module(It generally changes from system to system)
