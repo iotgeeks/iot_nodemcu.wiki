@@ -53,6 +53,9 @@ First Arduino IDE (Integrated Development Environment) is required to download.A
 4.Navigate to esp8266 (Scroll Down) by esp8266 community and click Install. 
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/board%20manager%20open.PNG)
 
+5.After installing the Boards, you can again go to  ``Tools`` -> ``Boards`` and check the ESP8266 Modules,but where are the ports?? We need to install Drivers so that NodeMCU can talk with us!
+
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/esp_Boards.gif)<br>
 ### Installing Drivers
 There are two manufacturers of NodeMCU
 1.Amica
@@ -69,13 +72,17 @@ The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/n
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_extract.PNG)
 
 2.Run the SETUP file.
-![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_zip.PNG)
+
 
 **CP2102 DRIVER INSTALLATION**
 
 1.Extract the ZIP file
 
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_zip.PNG)
+
 2.Run the ``CP210xVCPInstaller_x64.exe`` -for 64 bit System, ``CP210xVCPInstaller_x86.exe`` -32 bit System
+
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_extract.PNG)
 
  
 
