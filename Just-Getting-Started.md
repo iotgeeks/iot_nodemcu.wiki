@@ -102,5 +102,7 @@ You are ready to go to coding part!
 3.Upload the code by clicking on the right arrow button or ``Ctrl+U``. The uploading might take upto 1 minute max.
 The LED built-in the NodeMCU will start to blink after the program has been uploaded.
 
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/nodemcu_blink.gif)
+
 
 
