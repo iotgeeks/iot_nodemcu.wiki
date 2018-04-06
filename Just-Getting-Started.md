@@ -58,15 +58,15 @@ First Arduino IDE (Integrated Development Environment) is required to download.A
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/esp_Boards.gif)<br>
 ### Installing Drivers
 There are two manufacturers of NodeMCU
-1.Amica
-![NodeMCU amica](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/amica.jpg)
-2.Lolin 
+1.Amica<br>
+![NodeMCU amica](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/amica.jpg)<br>
+2.Lolin <br>
 ![NodeMCU lolin](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/lolin.jpg)
-They both have different drivers used.
+They both have different drivers,hence different drivers softwares needs to be installed.Don't worry I got that covered too!
 
 The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/nodemcu/tree/master/Drivers)
 
-**CH340 DRIVER INSTALLATION**
+**CH340 DRIVER INSTALLATION**(The one for Fat NodeMCU)
 
 1.Extract the ZIP file.
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_extract.PNG)
@@ -74,7 +74,7 @@ The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/n
 2.Run the SETUP file.
 
 
-**CP2102 DRIVER INSTALLATION**
+**CP2102 DRIVER INSTALLATION**(Breadboard Friendly One)
 
 1.Extract the ZIP file
 
@@ -83,6 +83,9 @@ The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/n
 2.Run the ``CP210xVCPInstaller_x64.exe`` -for 64 bit System, ``CP210xVCPInstaller_x86.exe`` -32 bit System
 
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_extract.PNG)
+
+
+**Finally!**
 
  
 
