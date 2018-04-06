@@ -96,6 +96,11 @@ You are ready to go to coding part!
 ##Test Code
 1.Best way to check if NodeMCU is functioning properly, is to run a test code.
 2.Go to ``Files->Examples->01.Basics->Blink``<br>
+
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/test_code.PNG)
+
+3.Upload the code by clicking on the right arrow button or ``Ctrl+U``. The uploading might take upto 1 minute max.
+The LED built-in the NodeMCU will start to blink after the program has been uploaded.
+
 
 
