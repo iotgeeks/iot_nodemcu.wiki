@@ -21,7 +21,6 @@ This Wiki will help you getting started with NodeMCU
 
 4.Test Code
 
-5.Exercise
 
 ## NodeMCU 
 The [NodeMCU ](http://nodemcu.com/index_en.html) (Node MicroController Unit) is an open source software and hardware development environment that is built around a very inexpensive System-on-a-Chip (SoC) called the ESP8266. The ESP8266, designed and manufactured by Espressif Systems, contains all crucial elements of the modern computer: CPU, RAM, networking (wifi), and even a modern operating system and SDK,but it is quite difficult to work with ESP8266. 
@@ -64,13 +63,14 @@ There are two manufacturers of NodeMCU
 ![NodeMCU lolin](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/lolin.jpg)
 They both have different drivers,hence different drivers softwares needs to be installed.Don't worry I got that covered too!
 
-The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/nodemcu/tree/master/Drivers)
+The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/nodemcu/tree/master/Drivers).
+Before that connect your NodeMCU to the System.
 
 **CH340 DRIVER INSTALLATION**(The one for Fat NodeMCU)
 
+
 1.Extract the ZIP file.
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_extract.PNG)
-
 2.Run the SETUP file.
 
 
@@ -85,9 +85,17 @@ The respective drivers are uploaded here-[Drivers](https://github.com/iotgeeks/n
 ![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/cp2102_extract.PNG)
 
 
-**Finally!**
+## Assembling the Hardware 
+**Finally to the fun part** 
+1.Connect the board if not connected to the computer.
+2.Go to ``Tools->Boards->NodeMCU 1.0 (ESP 12E Module)``
+3.Go to ``Tools->port`` and select the port which corresponds to NodeMCU Module(It generally changes from system to system)
 
- 
+You are ready to go to coding part!
 
+##Test Code
+1.Best way to check if NodeMCU is functioning properly, is to run a test code.
+2.Go to ``Files->Examples->01.Basics->Blink``<br>
+![](https://github.com/iotgeeks/nodemcu/blob/master/Tutorial_Github_sam/test_code.PNG)
 
 
